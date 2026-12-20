@@ -39,6 +39,6 @@ Meu site pessoal, em página única e sem dependências — [veja no ar](https:/
 ![Linux](https://img.shields.io/badge/Fedora-51A2DA?style=flat-square&logo=fedora&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-### 🌎 Idiomas
+###  Idiomas
 
 Português (nativo) · Inglês (intermediário — leitura de documentação técnica)

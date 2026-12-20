@@ -1,4 +1,4 @@
-<h1 align="center">Olá, eu sou o Arthur 👋</h1>
+<h1 align="center">Olá, eu sou o Arthur </h1>
 
 <p align="center">
   Estudante de <b>Ciência da Computação</b> na UNIFOR, em Fortaleza (CE).<br>
@@ -17,7 +17,7 @@
 
 ---
 
-### 🛠️ Projetos em destaque
+###  Projetos em destaque
 
 **[Sistema de Gestão para Gráfica](https://github.com/arthuroizus/controle-vendas-grafica)** · Java  
 Controle de vendas e gestão de pedidos, desenvolvido com Programação Orientada a Objetos e modelado com diagrama de classes em UML.
@@ -28,7 +28,7 @@ Controlador físico integrado a um app mobile de 4 telas (MIT App Inventor), com
 **[Portfólio](https://github.com/arthuroizus/Portfolio)** · HTML · CSS · JavaScript  
 Meu site pessoal, em página única e sem dependências — [veja no ar](https://arthuroizus.github.io/Portfolio/).
 
-### 💻 Tecnologias
+###  Tecnologias
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)

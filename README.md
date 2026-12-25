@@ -12,7 +12,8 @@
 
 <p align="center">
   <a href="https://arthuroizus.github.io/Portfolio/"><img src="assets/tecla-portfolio.svg" height="44" alt="Ver meu portfólio"></a>
-  <a href="https://arthuroizus.github.io/Portfolio/#contato"><img src="assets/tecla-contato.svg" height="44" alt="Falar comigo"></a>
+  <a href="mailto:arthurtorres039@gmail.com">
+<img src="assets/tecla-email.svg" height="44" alt="Enviar e-mail"></a>
 </p>
 
 ---
